@@ -1,0 +1,11 @@
+{
+ "lib": "lazr_delegates",
+ "top": "lazr.delegates",
+ "source": "top-level re-exports",
+ "funcs": 2,
+ "consts": 0,
+ "words_after": 2,
+ "mods": [
+  "lazr.delegates"
+ ]
+}
