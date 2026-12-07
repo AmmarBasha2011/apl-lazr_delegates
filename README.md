@@ -1,6 +1,6 @@
 # مكتبة lazr_delegates للغة APL
 
-مكتبة lazr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lazr`.
+مكتبة lazr.delegates: تفويض السمات لكائن تاني بأسماء عربية.
 
 ## التثبيت
 
@@ -11,12 +11,12 @@
 أو من داخل مشروعك:
 
 ```apl
-استورد lazr
+استورد lazr.delegates
 ```
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها `lazr`، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها `lazr.delegates`، فلازم تكون متسطبة:
 
 ```
 pip install lazr.delegates
@@ -24,16 +24,9 @@ pip install lazr.delegates
 
 ## الكلمات اللي بتضيفها
 
-**9 عنصراً عربياً** (الدوال: 9، الثوابت: 0).
+**2 عنصراً عربياً** (الدوال: 2، الثوابت: 0).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `لازر_إعداد_ينتيرفاسيس_إعداد_ستشيما_خطأ` | `lazr.config.interfaces.ConfigSchemaError` | دالة |
-| `لازر_إعداد_ينتيرفاسيس_إعداد_يرورس` | `lazr.config.interfaces.ConfigErrors` | دالة |
-| `لازر_إعداد_ينتيرفاسيس_ريديفينيد_سيكتيون_خطأ` | `lazr.config.interfaces.RedefinedSectionError` | دالة |
-| `لازر_إعداد_ينتيرفاسيس_ريديفينيد_مفتاح_خطأ` | `lazr.config.interfaces.RedefinedKeyError` | دالة |
-| `لازر_إعداد_ينتيرفاسيس_نو_إعداد_خطأ` | `lazr.config.interfaces.NoConfigError` | دالة |
-| `لازر_إعداد_ينتيرفاسيس_نو_كاتيجوري_خطأ` | `lazr.config.interfaces.NoCategoryError` | دالة |
-| `لازر_إعداد_ينتيرفاسيس_ونكنون_سيكتيون_خطأ` | `lazr.config.interfaces.UnknownSectionError` | دالة |
-| `لازر_إعداد_ينتيرفاسيس_ونكنون_مفتاح_خطأ` | `lazr.config.interfaces.UnknownKeyError` | دالة |
-| `لازر_إعداد_ينتيرفاسيس_ينفاليد_سيكتيون_اسم_خطأ` | `lazr.config.interfaces.InvalidSectionNameError` | دالة |
+| `لازر_ديلغيتس_باسثراوغ` | `lazr.delegates.Passthrough` | دالة |
+| `لازر_ديلغيتس_ديليجات_إلى` | `lazr.delegates.delegate_to` | دالة |
