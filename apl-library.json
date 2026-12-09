@@ -1,20 +1,20 @@
 {
-  "name": "lazr_delegates",
-  "package": "lazr.delegates",
-  "version": "1.0.0",
-  "title": "مكتبة lazr_delegates — مكتبة lazr للغة APL للغة APL",
-  "description": "مكتبة lazr للغة APL. كلمات عربية للغة APL تلف حزمة lazr.",
-  "entry": "lazr_delegates_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lazr.delegates"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lazr_delegates"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lazr_delegates"
+ "name": "lazr_delegates",
+ "package": "lazr.delegates",
+ "version": "1.0.0",
+ "title": "مكتبة lazr_delegates للغة APL",
+ "description": "مكتبة lazr للغة APL. كلمات عربية للغة APL تلف حزمة lazr.",
+ "entry": "lazr_delegates_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lazr.delegates"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lazr_delegates"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lazr_delegates"
 }
