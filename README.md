@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة lazr_delegates للغة APL
 
 مكتبة lazr.delegates: تفويض السمات لكائن تاني بأسماء عربية.
